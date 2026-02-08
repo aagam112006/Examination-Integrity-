@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Monitoring | Exam Integrity Awareness </title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            color: #1f2937;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #1e1b4b;
+        }
+
+        .nav-link {
+            color: #ffffff;
+            font-weight: 600;
+            padding: 8px 12px;
+            transition: background-color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background-color: #312e81;
+            border-radius: 6px;
+        }
+
+        .active {
+            background-color: #facc15;
+            color: #1e1b4b;
+            border-radius: 6px;
+        }
+
+        /* CONTENT CARDS */
+        .monitor-card {
+            border: 1px solid #e5e7eb;
+            border-left: 6px solid #1e1b4b;
+            border-radius: 14px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .monitor-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+
+<body class="p-6">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar max-w-6xl mx-auto px-8 py-4 flex justify-between items-center rounded-xl">
+    <div class="text-xl font-extrabold text-yellow-400 tracking-wide">
+        🖥️ Examination Monitoring
+    </div>
+
+    <ul class="flex space-x-6 font-semibold">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./monitoring.html" class="nav-link active">Monitoring</a></li>
+        <li><a href="./incidents.html" class="nav-link">Past Incidents</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<div class="max-w-6xl mx-auto mt-14 text-center">
+    <h1 class="text-5xl font-extrabold text-indigo-900 mb-6">
+        Examination Monitoring 
+    </h1>
+    <p class="text-gray-600 text-xl max-w-4xl mx-auto">
+        Examination monitoring is a structured mechanism designed to ensure
+        fairness, transparency, and discipline during examinations as prescribed
+        in institutional examination guidelines.
+    </p>
+</div>
+
+<!-- ================= INTRO SECTION ================= -->
+<div class="max-w-6xl mx-auto mt-14 bg-indigo-50 p-8 rounded-xl">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-4 text-center">
+        Purpose of Monitoring
+    </h2>
+    <p class="text-gray-700 text-lg text-center max-w-4xl mx-auto">
+        As per examination regulations, continuous monitoring is essential to
+        prevent unfair means, detect misconduct, and maintain the integrity of
+        the evaluation process. Monitoring ensures that examinations are conducted
+        in a controlled and disciplined environment.
+    </p>
+</div>
+
+<!-- ================= WHAT STUDENTS SHOULD KNOW (ACCORDION) ================= -->
+<div class="max-w-6xl mx-auto mt-16 bg-white p-8 rounded-xl border">
+    <button onclick="toggleSection('studentsKnow', this)"
+            class="w-full flex justify-between items-center text-3xl font-bold text-indigo-900">
+        What Students Should Know
+        <span class="text-3xl">+</span>
+    </button>
+
+    <ul id="studentsKnow"
+        class="hidden list-disc list-inside text-gray-700 text-lg max-w-4xl mx-auto space-y-2 mt-4">
+        <li>Any suspicious movement or behavior may be recorded.</li>
+        <li>Electronic devices are strictly prohibited inside examination halls.</li>
+        <li>Looking around repeatedly can be flagged as suspicious behavior.</li>
+        <li>Students must strictly follow invigilator instructions.</li>
+    </ul>
+</div>
+
+<!-- ================= MONITORING VIOLATIONS & RED FLAGS ================= -->
+<div class="max-w-6xl mx-auto mt-16">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-8 text-center">
+        Monitoring Violations 
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <div class="monitor-card p-6 bg-white">
+            <h3 class="text-2xl font-bold text-indigo-900 mb-3">👤 Repeated Head Movements</h3>
+            <p class="text-gray-700">
+                Continuous or unusual head movements, looking around frequently,
+                or attempting to view another candidate’s answer sheet may be
+                flagged during monitoring.
+            </p>
+        </div>
+
+        <div class="monitor-card p-6 bg-white">
+            <h3 class="text-2xl font-bold text-indigo-900 mb-3">📱 Hidden Electronic Devices</h3>
+            <p class="text-gray-700">
+                Possession or usage of mobile phones, smart watches, earphones,
+                or other electronic gadgets inside the examination hall is treated
+                as a serious violation.
+            </p>
+        </div>
+
+        <div class="monitor-card p-6 bg-white">
+            <h3 class="text-2xl font-bold text-indigo-900 mb-3">📝 Concealed Written Material</h3>
+            <p class="text-gray-700">
+                Notes written on paper slips, desks, body parts, or personal items
+                are detected through vigilant supervision and CCTV review.
+            </p>
+        </div>
+
+        <div class="monitor-card p-6 bg-white">
+            <h3 class="text-2xl font-bold text-indigo-900 mb-3">🧩 Suspicious Communication</h3>
+            <p class="text-gray-700">
+                Hand signals, verbal communication, or exchange of materials
+                between candidates during the examination are considered
+                suspicious and are investigated.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<!-- ================= MONITORING FLOW (ACCORDION) ================= -->
+<div class="max-w-6xl mx-auto mt-16 bg-indigo-50 p-8 rounded-xl">
+    <button onclick="toggleSection('monitorFlow', this)"
+            class="w-full flex justify-between items-center text-3xl font-bold text-indigo-900">
+        Monitoring Process Flow
+        <span class="text-3xl">+</span>
+    </button>
+
+    <ol id="monitorFlow"
+        class="hidden list-decimal list-inside text-gray-700 text-lg max-w-4xl mx-auto space-y-2 mt-4">
+        <li>Student entry and identity verification</li>
+        <li>Continuous CCTV and invigilator monitoring</li>
+        <li>Detection of suspicious activity</li>
+        <li>Reporting and documentation</li>
+        <li>Review by examination authorities</li>
+        <li>Action as per examination guidelines</li>
+    </ol>
+</div>
+
+<!-- ================= POST-EXAM REVIEW ================= -->
+<div class="max-w-6xl mx-auto mt-16 bg-indigo-50 p-8 rounded-xl">
+    <h2 class="text-3xl font-bold text-indigo-900 mb-4 text-center">
+        Post-Examination Review
+    </h2>
+    <p class="text-gray-700 text-lg text-center max-w-4xl mx-auto">
+        After the examination, reports from invigilators and CCTV footage are
+        reviewed by examination authorities. Any reported unfair means are
+        investigated, and disciplinary action is initiated as per examination
+        rules and procedures.
+    </p>
+</div>
+
+<!-- ================= DATA PRIVACY ================= -->
+<div class="max-w-6xl mx-auto mt-16 bg-white p-6 rounded-xl border text-center">
+    <h2 class="text-2xl font-bold text-indigo-900 mb-3">
+        Data Privacy & Fair Use
+    </h2>
+    <p class="text-gray-700 text-lg max-w-4xl mx-auto">
+        CCTV footage and monitoring data are used strictly for examination
+        integrity purposes and are accessed only by authorized examination
+        authorities.
+    </p>
+</div>
+
+<!-- ================= WARNING ================= -->
+<div class="max-w-5xl mx-auto mt-14 bg-yellow-100 border-l-4 border-yellow-500 p-4 rounded-lg text-center font-semibold text-yellow-900">
+    ⚠️ Continuous monitoring ensures that even minor malpractice attempts
+    are detected and addressed strictly.
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="max-w-6xl mx-auto mt-16 text-center text-indigo-900 font-semibold text-lg">
+   “ When examinations are fair, every student’s effort truly counts. ”
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+    function toggleSection(id, btn) {
+        const section = document.getElementById(id);
+        const icon = btn.querySelector("span");
+        section.classList.toggle("hidden");
+        icon.textContent = section.classList.contains("hidden") ? "+" : "−";
+    }
+</script>
+
+</body>
+</html>
